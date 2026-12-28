@@ -1,0 +1,17 @@
+{
+  "name": "IC Tax & Finance Control",
+  "short_name": "IC Tax & Fin",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#090e1a",
+  "theme_color": "#090e1a",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "LOGO IC.jpeg",
+      "sizes": "512x512",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}
